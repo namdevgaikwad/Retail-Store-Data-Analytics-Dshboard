@@ -30,9 +30,24 @@ The project uses a Star Schema data model to organize data efficiently and enabl
 
 <!-- Add your dashboard screenshot below -->
 
-![Retail Analytics Dashboard] ![alt text](<Screenshot 2026-12-14 172343.png>)
+![Retail Analytics Dashboard] 
+(Screenshots/Sales & Retuen analysis .png)
+(Screenshots/Business Insights.png)
 
-![alt text](<Screenshot 2026-12-14 172248.png>)
+## 🏗️ Data Model
+
+This project follows a Star Schema architecture to organize
+retail data for efficient analytical queries.
+
+The model consists of:
+- Fact Table: Stores transactional business data.
+- Dimension Tables: Provide descriptive attributes for
+  analyzing transactions across different business dimensions.
+
+### Data Model Diagram
+
+![Star Schema Data Model]
+(Screenshots/data-model.png)
 
 ## ⭐ Key Features
 
