@@ -1,33 +1,83 @@
-# Retail Star Schema Analytics Dashboard
+# 🛒 Retail Store Data Analytics Dashboard
 
-## Project Overview
+An interactive retail analytics project built using **Microsoft Power BI**, focusing on retail business performance analysis, data modeling, and business insights through an optimized Star Schema architecture.
 
-An interactive Retail Analytics Dashboard developed using Microsoft Power BI to analyze retail business performance and generate meaningful business insights.
+## 📌 Project Overview
 
-## Tools & Technologies
-- Microsoft Power BI
-- Power Query
-- DAX
-- Data Modeling
-- Star Schema
+This project focuses on analyzing retail sales data to understand business performance and present meaningful insights through an interactive Power BI dashboard.
 
-## Key Features
-- Interactive business performance dashboard
-- Star Schema data modeling
-- Data transformation using Power Query
-- Business KPIs and performance analysis
-- Interactive filters and visualizations
+The project uses a Star Schema data model to organize data efficiently and enable structured analysis across different business dimensions.
 
-## Dashboard Preview
+## 🎯 Project Objectives
 
-![Dashboard Preview](screenshots/dashboard.png)
+- Analyze retail sales performance.
+- Transform and prepare data for analysis.
+- Implement Star Schema data modeling.
+- Create meaningful business KPIs.
+- Build interactive dashboards for business insights.
+- Enable dynamic analysis using filters and visualizations.
 
-## Project File
+## 🛠️ Tools & Technologies
 
-The complete Power BI dashboard is available in this repository.
+| Technology | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and visualization |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures and calculated metrics |
+| Star Schema | Data modeling and relationships |
 
-Download the `.pbix` file and open it using Microsoft Power BI Desktop.
+## 📊 Dashboard Preview
 
-## Author
+<!-- Add your dashboard screenshot below -->
 
-Namdev Gaikwad
+![Retail Analytics Dashboard] ![alt text](<Screenshot 2026-12-14 172343.png>)
+
+![alt text](<Screenshot 2026-12-14 172248.png>)
+
+## ⭐ Key Features
+
+- Interactive retail analytics dashboard.
+- Star Schema-based data modeling.
+- Data transformation using Power Query.
+- KPI-based business performance analysis.
+- Interactive filters and visualizations.
+- Structured data analysis for business decision-making.
+
+## 🗂️ Repository Structure
+
+```text
+Retail-Store-Data-Analytics-Dashboard/
+│
+├── Screenshots/
+│   └── dashboard.png
+│
+├── Retail Store Data Analytics Dshboard.pbix
+│
+├── README.md
+│
+└── .gitignore
+```
+
+## 🚀 How to Use
+
+1. Clone or download this repository.
+2. Download the `.pbix` Power BI project file.
+3. Install Microsoft Power BI Desktop.
+4. Open the `.pbix` file.
+5. Explore the dashboard and interact with its visualizations.
+
+## 📁 Project File
+
+The complete Power BI dashboard is available in this repository:
+
+`Retail Store Data Analytics Dshboard.pbix`
+
+## 👨‍💻 Author
+
+**Namdev Gaikwad**
+
+- GitHub: [@namdevgaikwad](https://github.com/namdevgaikwad)
+
+---
+
+If you find this project useful, consider giving the repository a ⭐.
