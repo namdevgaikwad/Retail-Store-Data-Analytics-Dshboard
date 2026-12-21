@@ -31,34 +31,37 @@ The project uses a Star Schema data model to organize data efficiently and enabl
 Explore the key insights and interactive visualizations from the Retail Store Analytics Dashboard.
 
 ### 🏠 Overall Dashboard
-![Dashboard Overview](Screenshots/Business Insights.png)
+
+![Business Insights](Screenshots/Business%20Insights.png)
 
 ### 📈 Sales Analysis
-![Sales Analysis](Screenshots/Sales & Retuen analysis .png)
+
+![Sales Analysis](Screenshots/Sales%20%26%20Retuen%20analysis%20.png)
 
 ### 📦 Product Analysis
-![Product Analysis](Screenshots/Product Performance.png)
+
+![Product Performance](Screenshots/Product%20Performance.png)
 
 ### 👥 Customer Analysis
-![Customer Analysis](Screenshots/Customer aanalysis.png)
+
+![Customer Analysis](Screenshots/Customer%20aanalysis.png)
 
 ### 🌍 Regional Analysis
-![Regional Analysis](Screenshots/Business Insights.png)
+
+![Regional Analysis](Screenshots/Business%20Insights.png)
 
 ## 🏗️ Data Model
 
-This project follows a Star Schema architecture to organize
-retail data for efficient analytical queries.
+This project follows a Star Schema architecture to organize retail data for efficient analytical queries.
 
 The model consists of:
-- Fact Table: Stores transactional business data.
-- Dimension Tables: Provide descriptive attributes for
-  analyzing transactions across different business dimensions.
+
+- **Fact Table:** Stores transactional business data.
+- **Dimension Tables:** Provide descriptive attributes for analyzing transactions across different business dimensions.
 
 ### Data Model Diagram
 
-![Star Schema Data Model]
-(![alt text](Screenshots/data-model.png))
+![Star Schema Data Model](Screenshots/data-model.png)
 
 ## ⭐ Key Features
 
@@ -72,10 +75,14 @@ The model consists of:
 ## 🗂️ Repository Structure
 
 ```text
-Retail-Store-Data-Analytics-Dashboard/
+Retail-Store-Data-Analytics-Dshboard/
 │
 ├── Screenshots/
-│   └── dashboard.png
+│   ├── Business Insights.png
+│   ├── Sales & Retuen analysis .png
+│   ├── Product Performance.png
+│   ├── Customer aanalysis.png
+│   └── data-model.png
 │
 ├── Retail Store Data Analytics Dshboard.pbix
 │
