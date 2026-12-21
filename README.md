@@ -26,13 +26,24 @@ The project uses a Star Schema data model to organize data efficiently and enabl
 | DAX | Measures and calculated metrics |
 | Star Schema | Data modeling and relationships |
 
-## 📊 Dashboard Preview
+## 📸 Dashboard Preview
 
-<!-- Add your dashboard screenshot below -->
+Explore the key insights and interactive visualizations from the Retail Store Analytics Dashboard.
 
-![Retail Analytics Dashboard] 
-(Screenshots/Sales & Retuen analysis .png)
-(Screenshots/Business Insights.png)
+### 🏠 Overall Dashboard
+![Dashboard Overview](Screenshots/Business Insights.png)
+
+### 📈 Sales Analysis
+![Sales Analysis](Screenshots/Sales & Retuen analysis .png)
+
+### 📦 Product Analysis
+![Product Analysis](Screenshots/Product Performance.png)
+
+### 👥 Customer Analysis
+![Customer Analysis](Screenshots/Customer aanalysis.png)
+
+### 🌍 Regional Analysis
+![Regional Analysis](Screenshots/Business Insights.png)
 
 ## 🏗️ Data Model
 
@@ -47,7 +58,7 @@ The model consists of:
 ### Data Model Diagram
 
 ![Star Schema Data Model]
-(Screenshots/data-model.png)
+(![alt text](Screenshots/data-model.png))
 
 ## ⭐ Key Features
 
